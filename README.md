@@ -6,6 +6,8 @@
 
 <p align="center"><strong>Know Bengaluru's roads, junction by junction.</strong></p>
 
+<p align="center">theTraffic reached <strong>6,000+ users</strong> on its first day.</p>
+
 <p align="center">
   <a href="https://www.thetraffic.in">Live site</a> ·
   <a href="docs/METHODOLOGY.md">Methodology</a> ·
